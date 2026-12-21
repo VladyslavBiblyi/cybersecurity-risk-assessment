@@ -1,8 +1,8 @@
 # Cybersecurity risk assessment and security plan
 
-**Valley Forge Military College · CS 290 · Team capstone**
+**Team project · Valley Forge Military College**
 
-[Read the team report](CAPSTONE.pdf) · [Project brief](Capstone%20Project%20Instructions.pdf) · [My portfolio](https://github.com/VladyslavBiblyi/Portfolio)
+[Read the team report](CAPSTONE.pdf) · [My portfolio](https://github.com/VladyslavBiblyi/Portfolio)
 
 ## My contribution
 
@@ -17,3 +17,5 @@ The report reflects an academic assessment at the time of the project. Recommend
 ## Reference material
 
 The team consulted the [FCC Cyberplanner](FCC%20cyberplanner.pdf) and a [university IT security plan](UNF%20IT%20Security%20Plan.pdf). These documents are supporting references by their respective authors.
+
+Prepared for CS 290. [Original project brief](Capstone%20Project%20Instructions.pdf)
