@@ -1,48 +1,19 @@
-# VFMC Cybersecurity Risk Assessment & Security Plan
+# Cybersecurity risk assessment and security plan
 
-This project is a comprehensive cybersecurity assessment and security plan developed for Valley Forge Military College (VFMC).
-The analysis follows a structured risk-management framework, incorporating guidance from federal cybersecurity standards and 
-industry best practices. The work includes evaluation of organizational, process, and technology risks, along with actionable 
-recommendations to strengthen VFMC’s security posture.
+**Valley Forge Military College · CS 290 · Team capstone**
 
-## Project Overview
-The security plan was created in alignment with the CS290 Capstone Project requirements and models real-world consulting work. 
-It evaluates existing controls, identifies vulnerabilities, and proposes improvements across multiple domains, including:
+[Read the team report](CAPSTONE.pdf) · [Project brief](Capstone%20Project%20Instructions.pdf) · [My portfolio](https://github.com/VladyslavBiblyi/Portfolio)
 
-- **Risk Management**
-- **People & Policy Risks**
-  - Organizational policy  
-  - Legal & regulatory compliance  
-  - Personnel security & training  
-- **Process Risks**
-  - Operational risks  
-  - Physical security  
-- **Technology Risks**
-  - Network security  
-  - Platform security  
-  - Application/software risks  
+## My contribution
 
-These categories follow the structure outlined by the VFMC ISS Cyber Security Plan Template and Capstone Instructions.  
+I wrote the **Process Risks** section and helped combine the team's work into one security plan. My section covered operational procedures and physical security. It sits alongside the team's analysis of people, policy and technology.
 
-## Key Contributions
-- Conducted a full cybersecurity risk assessment based on interviews, documentation review, and best practices.
-- Analyzed threat vectors, vulnerabilities, and campus-wide operational challenges.
-- Provided strategic recommendations for access control, training, policy enforcement, infrastructure security, and incident response.
-- Authored the Process Risks section and contributed to overall plan consolidation.
+## How to read the report
 
-## Files Included
-- **VFMC Cyber Security Plan (PDF)** - full written assessment  
-- **Reference materials** used during analysis (FCC Cyber Planner, USF IT Plan, etc.)  
-- **Capstone Instructions** - defining scope and required domains  
+Start with the assessment of existing controls. Then pick one risk and follow it through the proposed response. For example, when reviewing physical access, consider who owns the procedure, how staff follow it and what evidence would show that it works.
 
-## Skills Demonstrated
-- Organizational security assessment  
-- Risk identification and prioritization  
-- Policy and compliance evaluation  
-- Technical and physical security analysis  
-- Incident response planning  
-- Collaborative report development  
-- Alignment with NIST-inspired frameworks and best practices  
+The report reflects an academic assessment at the time of the project. Recommendations describe proposed changes. Implementation and current campus conditions are outside the scope of the report.
 
-This project reflects real-world cybersecurity consulting work and demonstrates the ability to apply structured security frameworks to a live organizational environment.
+## Reference material
 
+The team consulted the [FCC Cyberplanner](FCC%20cyberplanner.pdf) and a [university IT security plan](UNF%20IT%20Security%20Plan.pdf). These documents are supporting references by their respective authors.
