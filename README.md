@@ -14,8 +14,9 @@ Start with the assessment of existing controls. Then pick one risk and follow it
 
 The report reflects an academic assessment at the time of the project. Recommendations describe proposed changes. Implementation and current campus conditions are outside the scope of the report.
 
-## Reference material
+## References
 
-The team consulted the [FCC Cyberplanner](FCC%20cyberplanner.pdf) and a [university IT security plan](UNF%20IT%20Security%20Plan.pdf). These documents are supporting references by their respective authors.
+The team consulted the FCC Cyberplanner and the University of South Florida IT Security Plan. These links point to the institutions’ resources and may differ from the editions used in 2024.
 
-Prepared for CS 290. [Original project brief](Capstone%20Project%20Instructions.pdf)
+- [FCC Small Biz Cyber Planner](https://www.fcc.gov/cyberplanner)
+- [University of South Florida cybersecurity resources](https://www.usf.edu/it/services/cybersecurity)
